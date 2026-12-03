@@ -1,6 +1,9 @@
 .list-club{
     border: 2px solid #333;
+    margin: auto;
+    padding: 5px 20px;
     margin-bottom: 20px;
+    width: fit-content;
 }
 h1{
     text-transform: uppercase;
