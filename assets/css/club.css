@@ -1,0 +1,16 @@
+.calender-club{
+    margin: auto;
+    width: fit-content;
+    margin-bottom: 20px;
+}
+
+table, td, th, tr {
+    border: 1px solid #333;
+    border-collapse: collapse;
+    padding: 10px;
+}
+
+h3{
+    color: #ee5050;
+    text-align: center;
+}
