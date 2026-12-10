@@ -9,3 +9,4 @@ tại trang index.html là phần code về danh sách câu lạc bộ, và link
 + các file css, img, icons được lưu trong folder assets
 + file index.html
 + club.html để hiển thị bảng lịch học các môn thể thao
++ sign.html là trang dùng form đăng kí thông tin
