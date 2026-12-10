@@ -1,0 +1,15 @@
+.form-input{
+    margin-bottom: 10px;
+}
+
+input, select{
+    padding: 4px 8px;
+    margin-left: 10px;
+    
+}
+.form-sign-in{
+    border: 1px solid #333;
+    width: fit-content;
+    padding:10px 20px;
+    margin: auto;
+}
